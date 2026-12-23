@@ -1,0 +1,15 @@
+# Build outputs
+buildDB
+query
+compare
+*.o
+*.dSYM/
+
+# Generated feature files (rebuild with ./buildDB); keep the ResNet18 embeddings
+*.csv
+!ResNet18_olym.csv
+seed_results/
+
+# OS / editor
+.DS_Store
+.vscode/
